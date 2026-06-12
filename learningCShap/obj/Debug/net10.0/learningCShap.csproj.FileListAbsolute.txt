@@ -1,0 +1,14 @@
+C:\Users\class12\Documents\C#\learningCShap\bin\Debug\net10.0\learningCShap.exe
+C:\Users\class12\Documents\C#\learningCShap\bin\Debug\net10.0\learningCShap.deps.json
+C:\Users\class12\Documents\C#\learningCShap\bin\Debug\net10.0\learningCShap.runtimeconfig.json
+C:\Users\class12\Documents\C#\learningCShap\bin\Debug\net10.0\learningCShap.dll
+C:\Users\class12\Documents\C#\learningCShap\bin\Debug\net10.0\learningCShap.pdb
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.AssemblyInfoInputs.cache
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.AssemblyInfo.cs
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.csproj.CoreCompileInputs.cache
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.dll
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\refint\learningCShap.dll
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.pdb
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.genruntimeconfig.cache
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\ref\learningCShap.dll
