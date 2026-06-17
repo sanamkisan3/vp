@@ -12,3 +12,4 @@ C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\refint\learningCSh
 C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.pdb
 C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.genruntimeconfig.cache
 C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\ref\learningCShap.dll
+C:\Users\class12\Documents\C#\learningCShap\obj\Debug\net10.0\learningCShap.sourcelink.json

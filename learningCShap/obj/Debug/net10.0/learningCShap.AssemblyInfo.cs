@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("learningCShap")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dedbb9d5a78be9c121ebfc59326d2c5152470fef")]
 [assembly: System.Reflection.AssemblyProductAttribute("learningCShap")]
 [assembly: System.Reflection.AssemblyTitleAttribute("learningCShap")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
